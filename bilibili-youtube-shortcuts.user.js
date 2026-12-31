@@ -1,13 +1,15 @@
 // ==UserScript==
 // @name         Bilibili YouTube Shortcuts
 // @namespace    local.bili-yt-shortcuts
-// @version      1.0.0
+// @version      1.0.1
 // @description  把 YouTube 播放快捷键映射到 B 站网页播放器：补齐 K/J/L、0-9 百分比跳转、C 字幕、T 宽屏、I 小窗、Shift+,/. 倍速、,/. 逐帧、Home/End、Shift+N/P 等；B 站已有的 Space/方向键/F/Esc/M/D 保持原生。
 // @match        https://www.bilibili.com/video/*
 // @match        https://www.bilibili.com/bangumi/play/*
 // @match        https://www.bilibili.com/list/*
 // @match        https://www.bilibili.com/medialist/play/*
 // @match        https://www.bilibili.com/cheese/play/*
+// @downloadURL  https://raw.githubusercontent.com/chen3feng/user-scripts/main/bilibili-youtube-shortcuts.user.js
+// @updateURL    https://raw.githubusercontent.com/chen3feng/user-scripts/main/bilibili-youtube-shortcuts.user.js
 // @run-at       document-idle
 // @grant        none
 // ==/UserScript==
