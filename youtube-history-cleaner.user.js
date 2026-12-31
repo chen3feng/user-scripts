@@ -1,9 +1,11 @@
 // ==UserScript==
 // @name         YouTube Watch Later Cleaner (progress ≥95%)
 // @namespace    local.ytbwlc
-// @version      1.1.6
+// @version      1.1.7
 // @description  只移除 Watch Later 里观看进度达到阈值的视频。支持一键批量、卡片内联按钮、结果列表逐条删除。默认 dry-run。
 // @match        https://www.youtube.com/playlist?list=WL
+// @downloadURL  https://raw.githubusercontent.com/chen3feng/user-scripts/main/youtube-history-cleaner.user.js
+// @updateURL    https://raw.githubusercontent.com/chen3feng/user-scripts/main/youtube-history-cleaner.user.js
 // @run-at       document-idle
 // @grant        none
 // ==/UserScript==
