@@ -1,0 +1,19 @@
+{
+  "name": "user-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal userscripts for YouTube and Bilibili",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test",
+    "syntax": "node --check bilibili-youtube-shortcuts.user.js && node --check youtube-history-cleaner.js",
+    "check": "npm run syntax && npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "jsdom": "^31.3.0"
+  }
+}
