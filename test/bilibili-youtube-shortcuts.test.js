@@ -6,7 +6,7 @@ import test from 'node:test';
 import { JSDOM } from 'jsdom';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const scriptPath = path.resolve(__dirname, '..', 'bilibili-youtube-shortcuts.user.js');
+const scriptPath = path.resolve(__dirname, '..', 'scripts', 'bilibili-youtube-shortcuts.user.js');
 const scriptCode = fs.readFileSync(scriptPath, 'utf8');
 
 const HTML = `<!doctype html>

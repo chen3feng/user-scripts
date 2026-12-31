@@ -7,7 +7,7 @@
   "scripts": {
     "lint": "eslint .",
     "test": "node --test",
-    "syntax": "node --check bilibili-youtube-shortcuts.user.js && node --check youtube-history-cleaner.user.js",
+    "syntax": "node --check scripts/bilibili-youtube-shortcuts.user.js && node --check scripts/youtube-history-cleaner.user.js",
     "check": "npm run syntax && npm run lint && npm test"
   },
   "devDependencies": {
