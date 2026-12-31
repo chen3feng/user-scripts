@@ -9,19 +9,16 @@ Personal userscripts for YouTube and Bilibili.
 | File | Purpose | Matches |
 | --- | --- | --- |
 | [`bilibili-youtube-shortcuts.user.js`](bilibili-youtube-shortcuts.user.js) | Maps YouTube playback shortcuts onto the Bilibili web player | Bilibili video, bangumi, list, medialist, cheese pages |
-| [`youtube-history-cleaner.js`](youtube-history-cleaner.js) | Removes videos from YouTube Watch Later when watched progress reaches a threshold | `https://www.youtube.com/playlist?list=WL` |
+| [`youtube-history-cleaner.user.js`](youtube-history-cleaner.user.js) | Removes videos from YouTube Watch Later when watched progress reaches a threshold | `https://www.youtube.com/playlist?list=WL` |
 
 ## Installation
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
-2. Install a script:
-   - **From a URL:** open the raw `.user.js` URL; the userscript manager shows its install page.
-   - **Local file:** serve the repository over HTTP, for example:
-     ```bash
-     python3 -m http.server 8000
-     ```
-     then open `http://127.0.0.1:8000/bilibili-youtube-shortcuts.user.js` in the browser.
-   - You can also paste the file contents into the manager's dashboard.
+2. Install a script by opening its raw URL; the userscript manager shows its install page:
+   - [Install `bilibili-youtube-shortcuts.user.js`](https://raw.githubusercontent.com/chen3feng/user-scripts/main/bilibili-youtube-shortcuts.user.js)
+   - [Install `youtube-history-cleaner.user.js`](https://raw.githubusercontent.com/chen3feng/user-scripts/main/youtube-history-cleaner.user.js)
+
+   You can also serve the repository locally (`python3 -m http.server 8000`) and open `http://127.0.0.1:8000/<script>.user.js`, or paste the file contents into the manager's dashboard.
 3. Refresh the target site.
 
 ## bilibili-youtube-shortcuts.user.js
@@ -67,7 +64,7 @@ Edit `CFG` at the top of the script:
 - The script ignores key events while focus is inside inputs, textareas, contenteditable elements, or the danmaku input box.
 - It listens in the capture phase and stops propagation only for the keys it handles, so Bilibili's native handlers are not triggered twice.
 
-## youtube-history-cleaner.js
+## youtube-history-cleaner.user.js
 
 Scans the YouTube Watch Later playlist and removes videos whose watched progress is at or above a threshold.
 
@@ -128,7 +125,7 @@ Unit tests live in [`test/bilibili-youtube-shortcuts.test.js`](test/bilibili-you
 ```text
 .
 ├── bilibili-youtube-shortcuts.user.js
-├── youtube-history-cleaner.js
+├── youtube-history-cleaner.user.js
 ├── test/
 │   └── bilibili-youtube-shortcuts.test.js
 ├── eslint.config.js

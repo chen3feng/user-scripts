@@ -9,19 +9,16 @@
 | 文件 | 作用 | 匹配页面 |
 | --- | --- | --- |
 | [`bilibili-youtube-shortcuts.user.js`](bilibili-youtube-shortcuts.user.js) | 把 YouTube 播放快捷键映射到 B 站网页播放器 | B 站视频、番剧、列表、合集、课堂页面 |
-| [`youtube-history-cleaner.js`](youtube-history-cleaner.js) | 删除 YouTube 稍后观看中观看进度达到阈值的视频 | `https://www.youtube.com/playlist?list=WL` |
+| [`youtube-history-cleaner.user.js`](youtube-history-cleaner.user.js) | 删除 YouTube 稍后观看中观看进度达到阈值的视频 | `https://www.youtube.com/playlist?list=WL` |
 
 ## 安装
 
 1. 安装 [Tampermonkey](https://www.tampermonkey.net/) 或 [Violentmonkey](https://violentmonkey.github.io/)。
-2. 安装脚本：
-   - **通过 URL 安装：** 在浏览器打开 `.user.js` 原始地址，脚本管理器会自动弹出安装页。
-   - **本地文件：** 在仓库目录启动一个 HTTP 服务，例如：
-     ```bash
-     python3 -m http.server 8000
-     ```
-     然后在浏览器打开 `http://127.0.0.1:8000/bilibili-youtube-shortcuts.user.js`。
-   - 也可以把文件内容直接粘贴到脚本管理器的管理面板中。
+2. 在浏览器打开脚本的原始地址，脚本管理器会自动弹出安装页：
+   - [安装 `bilibili-youtube-shortcuts.user.js`](https://raw.githubusercontent.com/chen3feng/user-scripts/main/bilibili-youtube-shortcuts.user.js)
+   - [安装 `youtube-history-cleaner.user.js`](https://raw.githubusercontent.com/chen3feng/user-scripts/main/youtube-history-cleaner.user.js)
+
+   也可以在仓库目录启动本地 HTTP 服务（`python3 -m http.server 8000`）后打开 `http://127.0.0.1:8000/<脚本名>.user.js`，或把文件内容直接粘贴到脚本管理器的管理面板中。
 3. 刷新目标网站页面。
 
 ## bilibili-youtube-shortcuts.user.js
@@ -67,7 +64,7 @@
 - 焦点位于输入框、文本域、contenteditable 元素或弹幕输入框时，脚本不会拦截按键。
 - 脚本在 `window` 捕获阶段监听，只对自身处理的按键调用 `stopImmediatePropagation()`，避免和 B 站原生冒泡监听重复触发。
 
-## youtube-history-cleaner.js
+## youtube-history-cleaner.user.js
 
 扫描 YouTube 稍后观看列表，移除观看进度达到阈值的视频。
 
@@ -128,7 +125,7 @@ npm test         # Node test runner + jsdom 单元测试
 ```text
 .
 ├── bilibili-youtube-shortcuts.user.js
-├── youtube-history-cleaner.js
+├── youtube-history-cleaner.user.js
 ├── test/
 │   └── bilibili-youtube-shortcuts.test.js
 ├── eslint.config.js

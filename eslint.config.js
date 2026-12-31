@@ -4,7 +4,7 @@ import globals from 'globals';
 export default [
   js.configs.recommended,
   {
-    files: ['*.user.js', 'youtube-history-cleaner.js'],
+    files: ['*.user.js'],
     languageOptions: {
       ecmaVersion: 2022,
       sourceType: 'script',
